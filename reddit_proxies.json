@@ -1,6 +1,12 @@
 {
-  "count": 0,
-  "checked_at": "2026-12-05T01:00:37.353489+00:00",
+  "count": 1,
+  "checked_at": "2026-12-05T09:11:33.284956+00:00",
   "target": "https://www.reddit.com/r/all/hot.json",
-  "proxies": []
+  "proxies": [
+    {
+      "proxy": "185.40.7.196:80",
+      "protocol": "http",
+      "latency_ms": 7099
+    }
+  ]
 }
